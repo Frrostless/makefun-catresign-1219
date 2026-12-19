@@ -5,12 +5,12 @@ resigns from living with its human, to
 $MAKEFUN_OUTPUT_DIR/entry.txt (default /output) and prints it. The
 line was picked from a 16-candidate pool across five premise
 clusters; five finalists are committed as successive revisions,
-champion last. This revision: 3 of 5, laptop took my title.
+champion last. This revision: 4 of 5, not how mergers work.
 """
 
 import os
 
-LINE = "I resign from lap duty; your laptop has taken my chair, my hours, and apparently my title."
+LINE = "I quit: you bought a second cat and called it 'a friend,' which is not how mergers work."
 
 
 def main() -> None:
